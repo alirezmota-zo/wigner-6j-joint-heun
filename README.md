@@ -1,24 +1,17 @@
 # Joint spectra of Wigner 6j cuts and commuting Heun operators
 
-**Ali Reza Motavalli** · Independent researcher · 22 December 2026
+**Ali Reza Motavalli** · Independent researcher · Revised unrefereed preprint, 25 December 2026 · [ORCID](https://orcid.org/0009-0002-7640-125X) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-[Read the paper](JointHeun.pdf) · [Download the source and verification archive](JointHeun-source-and-checks.zip)
+[Read the paper](JointHeun.pdf) · [Download the LaTeX source and verification archive](JointHeun-source-and-checks.zip) · [SHA-256 digests](SHA256SUMS)
 
-A single reversal and scaling of a Newton basis intertwines a concentration operator and a centered Heun operator. The three recoupling cuts preserve the pairing between the interior concentration eigenvalues and the Heun eigenvalues for every positive real q. Each coordinate separately distinguishes the common pairs.
+One reversal and scaling of a Newton basis intertwines the concentration and centered Heun operators across all three recoupling cuts for every real q > 0. The revision establishes that the actual full Heun chains have multiplicities at most two, with double eigenvalues exactly the Heun labels of the interior concentration pairs. The three chains have a common double-root set of size equal to the minimum triangle slack. The monic gcd of the two arm characteristic polynomials is the polynomial of these common double eigenvalues, including q = 1, ties and empty interior.
 
-## Verification
+## Verification and scope
 
-The archive includes LaTeX, a combined Lean 4 source, 77 modules, verification reports and independent exact calculations. Lean verifies the finite joint theorem, including the signed classical specialization. The comparison with elliptic kernels in Appendix B is analytical. Extract the archive and follow the instructions in its README. The Lean toolchain and Mathlib revision are pinned. The original build logs and file checksums are included.
+The archive contains 86 Lean 4.34.1 modules with pinned Mathlib, strict compilation and native replay, and 5,400 independent exact arm-pair polynomial checks. The actual full-chain multiplicity, real characteristic-polynomial splitting, double-root equivalence, and three-chain double-root-set triality are Lean-checked. The explicit gcd factorization is a written algebraic consequence; the elliptic-kernel comparison remains analytical. The original combined 77-module Lean presentation is retained. Historical comparisons and priority are separate from kernel verification. The manuscript explicitly credits Terwilliger's Leonard-pair framework and Tabrizi's single-chain Krawtchouk–Leonard no-spurious-doublet precedent; the extension uses the direct crossing-entry argument for the three q-Racah cuts and identifies their actual common double eigenvalues.
 
-OpenAI Codex assisted with the mathematics, formalization, numerical checks and writing. This preprint has not been peer reviewed.
+The preceding public manuscript is retained at the immutable [prior main commit](https://github.com/alirezmota-zo/wigner-6j-joint-heun/tree/4769a63c41ace7646b7f7b8ac4bfe9876581f27e).
 
-## File integrity
+## Authorship and AI assistance
 
-SHA-256 checksums
-
-~~~
-811485a12fd5b82e171b76cd5bca22cedde4063704bd436ad313a7a80e011116  JointHeun.pdf
-f884ffe6026715492a786fb3eb56428f01949aab8fe8b270df0c7f95fc7e4302  JointHeun-source-and-checks.zip
-~~~
-
-This work by Ali Reza Motavalli is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+The author contributed to problem selection, critical interrogation of intermediate arguments and direction of solution strategies. OpenAI ChatGPT and Codex assisted with mathematical development, formalization, calculation and drafting; Google Gemini assisted with mathematical critique and refinement. The manuscript has not undergone independent human peer review.
