@@ -1,5 +1,7 @@
 # Joint spectra of Wigner 6j cuts and commuting Heun operators
 
+**Lean supplement of 27 December 2026.** [Arm polynomials, interpolation and cyclicity](formal/2026-12-27/README.md) gives the exact assumptions, conclusions and replay instructions. The manuscript and its archived proof files are unchanged.
+
 **Revision of 26 December 2026.** The joint multiplicities and explicit Newton intertwiner also appear in [Three rectangular cuts, Proposition B.1 and proof](https://github.com/alirezmota-zo/wigner-6j-three-cuts/blob/4f1465aede44c5ec7bfac29b4a77d4b0f0fc2f40/ThreeCuts-revised.pdf). This manuscript develops simplicity and the full-chain comparison with the scalar shift.
 
 **Ali Reza Motavalli** · Independent researcher · Revised unrefereed preprint, 26 December 2026 · [ORCID](https://orcid.org/0009-0002-7640-125X) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
